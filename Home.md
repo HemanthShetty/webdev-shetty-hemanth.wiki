@@ -16,4 +16,6 @@ Hosted URL- https://webdev-shetty-hemanth.herokuapp.com/test
 
 project Link-
 
-assignment Link-
+assignment Links
+
+assignment 2- https://webdev-shetty-hemanth.herokuapp.com/assets/index.html
