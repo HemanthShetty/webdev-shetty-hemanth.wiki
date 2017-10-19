@@ -100,3 +100,7 @@ Other Users
 
 Can receive any number of shipments of e-waste from the fictional company.
 Can send a message to any of the companies.
+
+
+
+Project.png
